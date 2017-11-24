@@ -5,7 +5,7 @@ Qtum Electrum 是基于知名比特币钱包Electrum修改而来的一款Qtum桌
 
 ### 下载安装
 
-在浏览器中访问 https://github.com/qtumproject/qtum-electrum/releases/latest 即可找到最新版Qtum Electrum的下载链接。
+在浏览器中访问 (https://github.com/qtumproject/qtum-electrum/releases/latest)[https://github.com/qtumproject/qtum-electrum/releases/latest] 即可找到最新版Qtum Electrum的下载链接。
 
 ![](http://img.codeface.cn/825e23cb2418573327113f136c6e27ea.png)
 
@@ -89,7 +89,7 @@ QTUM使用的是和比特币相同的多重签名机制，相比较于以太坊�
 
 Qtum Electrum 将支持智能合约的部署、数据读取、函数调用，同时会对Qtum区块链上发行的代币Token进行支持。
 
-Qtum Electrum正处于Beta公测阶段，如果你在使用过程中发现任何问题欢迎给我们提交issue https://github.com/qtumproject/qtum-electrum/issues
+Qtum Electrum正处于Beta公测阶段，如果你在使用过程中发现任何问题欢迎给我们提交issue (https://github.com/qtumproject/qtum-electrum/issues)[https://github.com/qtumproject/qtum-electrum/issues]
 
 
 
