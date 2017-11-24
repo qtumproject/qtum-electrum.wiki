@@ -40,18 +40,18 @@ Qtum Electrum 的界面非常简洁，点击上面的按钮可进行tab间的切
 
 ![](http://img.codeface.cn/e59638ccadae90e1f366534142340575.png)
 点击右下角的设置按钮，在弹窗中的“Appearance”页下可以进行语言切换，“Chinese” 即为中文，设置完成后关闭软件，重新打开就能生效。
-
-
+  
+  
 
 ![](http://img.codeface.cn/7cdacbe408a98d3a00a9e128beb26e30.png)
 在 “发送” 页，填写对方的Qtum地址和金额，使用默认手续费，点击“发送”即可。
-
-
+  
+  
 
 ![](http://img.codeface.cn/4e994a885963f09389d2c1be10e5924e.png)
 在 “接收” 页，我们可以将地址或者二维码拷贝下来，发送给其他人。 由于Qtum Electrum使用的是一个助记词管理多个地址的模式，因此你会发现接收地址会经常变化。
-
-
+  
+  
 
 ![](http://img.codeface.cn/d2ef6659a47a55686b6c6ef2fec58331.png)
 在 “历史”页，可以查看所有的收发记录，双击可查看交易详情。
@@ -65,14 +65,15 @@ QTUM使用的是和比特币相同的多重签名机制，相比较于以太坊�
 ![](http://img.codeface.cn/0e9cd174e07aa82ae5104c55704f4de7.png)
 ![](http://img.codeface.cn/955ebe89b5d0e21918c91476fdabd44e.png)
 在创建钱包的时候选择"Multi-signature wallet"
-
+  
 
 ![](http://img.codeface.cn/e418b21d572d84539c4df6efe944cc5c.png)
 接着选择伙伴数量和最小所需签名数。
-
+  
 
 然后根据提示填写自己的助记词和伙伴提供的公钥，你的伙伴们需要进行相同的前述操作才能看到他们自己的公钥。
 ![](http://img.codeface.cn/8d2c936a3b5b735c2c0a083eb8b06b76.png)
+  
 
 任何时候都不要把自己的私钥或者助记词给别人。
 任何时候都不要把自己的私钥或者助记词给别人。
@@ -87,6 +88,7 @@ QTUM使用的是和比特币相同的多重签名机制，相比较于以太坊�
 
 新建钱包, 选择 “Standard wallet” -> “Use a hardware device”,  一直点“下一步”。
 如果中间出现错误，请检查是否打开了其他钱包导致设备被占用，并尝试重新插拔ledger。
+  
 
 ![](http://img.codeface.cn/0b2b70d7163e15df5efe59448d54ebc7.png)
 当软件右下角硬件钱包图标显示为小绿点是表示硬件钱包已经成功连接上。
