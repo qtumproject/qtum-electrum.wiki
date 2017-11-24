@@ -11,7 +11,7 @@ Qtum Electrum 是基于知名比特币钱包Electrum修改而来的一款Qtum桌
 
 请根据你的操作系统选择合适的二进制程序，portable 意为绿色版，数据都存储在自身目录下，可以放在U盘之类的地方；setup 意为安装版，将会在把程序安装在C盘程序目录下，并在桌面创建快捷方式；
 
-如果你使用的是linux系统，请遵循 ![https://github.com/qtumproject/qtum-electrum/blob/master/README.md](https://github.com/qtumproject/qtum-electrum/blob/master/README.md) 中的步骤安装依赖环境。
+如果你使用的是linux系统，请遵循 [https://github.com/qtumproject/qtum-electrum/blob/master/README.md](https://github.com/qtumproject/qtum-electrum/blob/master/README.md) 中的步骤安装依赖环境。
 
 ### 创建和恢复钱包
 
