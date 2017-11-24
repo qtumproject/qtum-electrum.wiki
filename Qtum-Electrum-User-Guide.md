@@ -42,12 +42,15 @@ Qtum Electrum 的界面非常简洁，点击上面的按钮可进行tab间的切
 点击右下角的设置按钮，在弹窗中的“Appearance”页下可以进行语言切换，“Chinese” 即为中文，设置完成后关闭软件，重新打开就能生效。
 
 
+
 ![](http://img.codeface.cn/7cdacbe408a98d3a00a9e128beb26e30.png)
 在 “发送” 页，填写对方的Qtum地址和金额，使用默认手续费，点击“发送”即可。
 
 
+
 ![](http://img.codeface.cn/4e994a885963f09389d2c1be10e5924e.png)
 在 “接收” 页，我们可以将地址或者二维码拷贝下来，发送给其他人。 由于Qtum Electrum使用的是一个助记词管理多个地址的模式，因此你会发现接收地址会经常变化。
+
 
 
 ![](http://img.codeface.cn/d2ef6659a47a55686b6c6ef2fec58331.png)
