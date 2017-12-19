@@ -84,7 +84,7 @@ QTUM使用的是和比特币相同的多重签名机制，相比较于以太坊�
 这里将以 ledger 为例进行说明。
 
 ![](http://img.codeface.cn/3d6ddbdc1fba68c0ae82f79eb70e695f.png)
-首先将 ledger 连接到电脑上并解锁，由于ledger官方暂未推出Qtum Application，我们可以使用BitCoin模式，同时按下两个按键进入BitCoin模式。
+首先将 ledger 连接到电脑上并解锁，`使用BitCoin模式`，同时按下两个按键进入BitCoin模式。
 
 新建钱包, 选择 “Standard wallet” -> “Use a hardware device”,  一直点“下一步”。
 如果中间出现错误，请检查是否打开了其他钱包导致设备被占用，并尝试重新插拔ledger。
