@@ -97,7 +97,7 @@ QTUM使用的是和比特币相同的多重签名机制，相比较于以太坊�
 
 ## 后期规划
 
-Qtum Electrum 将支持智能合约的部署、数据读取、函数调用，同时会对Qtum区块链上发行的代币Token进行支持。
+Qtum Electrum 将支持智能合约的部署、数据读取、函数调用。
 
 Qtum Electrum正处于Beta公测阶段，如果你在使用过程中发现任何问题欢迎给我们提交issue [https://github.com/qtumproject/qtum-electrum/issues](https://github.com/qtumproject/qtum-electrum/issues)
 
