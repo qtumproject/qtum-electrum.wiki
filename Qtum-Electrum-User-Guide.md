@@ -93,8 +93,6 @@ QTUM使用的是和比特币相同的多重签名机制，相比较于以太坊�
 
 使用硬件钱包发送QTUM时，点击“发送”之后需要在ledger进行确认。
 
-## 后期规划
-
-Qtum Electrum 将支持智能合约的部署、数据读取、函数调用。
+## 写在最后
 
 Qtum Electrum正处于Beta公测阶段，如果你在使用过程中发现任何问题欢迎给我们提交issue [https://github.com/qtumproject/qtum-electrum/issues](https://github.com/qtumproject/qtum-electrum/issues)
