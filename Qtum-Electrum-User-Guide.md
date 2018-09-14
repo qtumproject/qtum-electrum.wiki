@@ -36,10 +36,6 @@ Qtum Electrum 是基于知名比特币钱包Electrum修改而来的一款Qtum桌
 
 Qtum Electrum 的界面非常简洁，点击上面的按钮可进行tab间的切换。
 
-![](http://ojaivn2ch.bkt.clouddn.com/e59638ccadae90e1f366534142340575.png)
-点击右下角的设置按钮，在弹窗中的“Appearance”页下可以进行语言切换，“Chinese” 即为中文，设置完成后关闭软件，重新打开就能生效。
-  
-  
 
 ![](http://ojaivn2ch.bkt.clouddn.com/7cdacbe408a98d3a00a9e128beb26e30.png)
 在 “发送” 页，填写对方的Qtum地址和金额，使用默认手续费，点击“发送”即可。
