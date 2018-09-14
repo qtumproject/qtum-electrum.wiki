@@ -15,9 +15,7 @@ Qtum Electrum 是基于知名比特币钱包Electrum修改而来的一款Qtum桌
 
 ### 创建和恢复钱包
 
-第一次打开钱包时，选择 “Auto Connect” 连接服务器。
-
-接下来会提示选择创建钱包的种类,
+第一次打开钱包时，会提示选择创建钱包的种类,
 
 ![](http://ojaivn2ch.bkt.clouddn.com/cfaf17237ff138adf4c601eadedea24b.png)
 
